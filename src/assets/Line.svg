@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1108.1 506.07">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-dasharray: 40;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 18px;
+      }
+
+      .cls-2 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        fill: #fff;
+        font-family: GambadoSansForte, 'Gambado Sans';
+        font-size: 138px;
+      }
+
+      .cls-4 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.03em;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M9,487.27c114.4-98.51,220.42-136.88,317.79-134.55,175.92,4.22,251.82,135.63,431.82,143.94,86.86,4.01,199.6-20.81,334.85-127.27"/>
+  <text class="cls-3" transform="translate(19.99 118.47)"><tspan x="0" y="0">D</tspan><tspan class="cls-5" x="103.5" y="0">r</tspan><tspan class="cls-2" x="157.04" y="0">aw </tspan><tspan class="cls-4" x="384.6" y="0">y</tspan><tspan x="453.6" y="0">our dunes</tspan></text>
+</svg>
